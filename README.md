@@ -922,3 +922,6 @@ MIT
 
 <!-- handsoff-issue-266 -->
 - #266: Moderation: Add bulk moderation actions for flagged content
+
+<!-- handsoff-issue-267 -->
+- #267: Moderation: Add automatic profanity filter for discussions
