@@ -919,3 +919,6 @@ MIT
 
 <!-- handsoff-issue-82 -->
 - #82: Add tests for QueueService job enqueueing and failure handling
+
+<!-- handsoff-issue-266 -->
+- #266: Moderation: Add bulk moderation actions for flagged content
